@@ -1,4 +1,5 @@
 # React + TypeScript + Vite
+React Control de Gastos es una aplicación desarrollada con React y TypeScript que permite gestionar ingresos y gastos de forma sencilla. Utiliza Context API para el manejo del estado global, junto con Hooks personalizados, useReducer y tipado estricto para garantizar una arquitectura escalable, mantenible y segura.
 
 This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
 
