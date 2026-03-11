@@ -1,74 +1,59 @@
-# React + TypeScript + Vite
-React Control de Gastos es una aplicación desarrollada con React y TypeScript que permite gestionar ingresos y gastos de forma sencilla. Utiliza Context API para el manejo del estado global, junto con Hooks personalizados, useReducer y tipado estricto para garantizar una arquitectura escalable, mantenible y segura.
+# 💰 Control de Gastos - React Context API
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+Aplicación web desarrollada con **React** para gestionar ingresos y gastos personales.
+Permite registrar transacciones, visualizar el balance actual y llevar un control simple de las finanzas.
 
-Currently, two official plugins are available:
+## 🚀 Tecnologías utilizadas
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Babel](https://babeljs.io/) (or [oxc](https://oxc.rs) when used in [rolldown-vite](https://vite.dev/guide/rolldown)) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+* **React**
+* **Context API** para manejo de estado global
+* **JavaScript**
+* **CSS**
+* **Node.js** y **npm** para gestión de dependencias
 
-## React Compiler
+## 📦 Instalación
 
-The React Compiler is currently not compatible with SWC. See [this issue](https://github.com/vitejs/vite-plugin-react/issues/428) for tracking the progress.
+1. Clonar el repositorio:
 
-## Expanding the ESLint configuration
+git clone https://github.com/kepfex/React-Control-de-Gastos---ContextAPI.git
 
-If you are developing a production application, we recommend updating the configuration to enable type-aware lint rules:
+2. Entrar en la carpeta del proyecto:
 
-```js
-export default defineConfig([
-  globalIgnores(['dist']),
-  {
-    files: ['**/*.{ts,tsx}'],
-    extends: [
-      // Other configs...
+cd React-Control-de-Gastos---ContextAPI
 
-      // Remove tseslint.configs.recommended and replace with this
-      tseslint.configs.recommendedTypeChecked,
-      // Alternatively, use this for stricter rules
-      tseslint.configs.strictTypeChecked,
-      // Optionally, add this for stylistic rules
-      tseslint.configs.stylisticTypeChecked,
+3. Instalar las dependencias:
 
-      // Other configs...
-    ],
-    languageOptions: {
-      parserOptions: {
-        project: ['./tsconfig.node.json', './tsconfig.app.json'],
-        tsconfigRootDir: import.meta.dirname,
-      },
-      // other options...
-    },
-  },
-])
-```
+npm install
 
-You can also install [eslint-plugin-react-x](https://github.com/Rel1cx/eslint-react/tree/main/packages/plugins/eslint-plugin-react-x) and [eslint-plugin-react-dom](https://github.com/Rel1cx/eslint-react/tree/main/packages/plugins/eslint-plugin-react-dom) for React-specific lint rules:
+4. Ejecutar la aplicación:
 
-```js
-// eslint.config.js
-import reactX from 'eslint-plugin-react-x'
-import reactDom from 'eslint-plugin-react-dom'
+npm run dev
 
-export default defineConfig([
-  globalIgnores(['dist']),
-  {
-    files: ['**/*.{ts,tsx}'],
-    extends: [
-      // Other configs...
-      // Enable lint rules for React
-      reactX.configs['recommended-typescript'],
-      // Enable lint rules for React DOM
-      reactDom.configs.recommended,
-    ],
-    languageOptions: {
-      parserOptions: {
-        project: ['./tsconfig.node.json', './tsconfig.app.json'],
-        tsconfigRootDir: import.meta.dirname,
-      },
-      // other options...
-    },
-  },
-])
-```
+## 🌐 Uso
+
+Una vez iniciado el proyecto, abrir el navegador en:
+
+http://localhost:5173
+
+Desde la aplicación podrás:
+
+* Agregar ingresos
+* Registrar gastos
+* Ver el balance total
+* Visualizar el historial de transacciones
+
+## 📂 Estructura del proyecto
+
+src/
+components/      # Componentes de la interfaz
+context/         # Manejo del estado global con Context API
+App.js           # Componente principal
+index.js         # Punto de entrada de la aplicación
+
+## 👨‍💻 Autor
+
+Proyecto utilizado con fines educativos para practicar **React y Context API**.
+
+## 📄 Licencia
+
+Este proyecto es de uso educativo y libre para modificar.
